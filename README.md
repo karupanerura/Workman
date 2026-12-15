@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/karupanerura/Workman.svg?branch=master)](https://travis-ci.org/karupanerura/Workman) [![Coverage Status](https://img.shields.io/coveralls/karupanerura/Workman/master.svg?style=flat)](https://coveralls.io/r/karupanerura/Workman?branch=master)
+[![Actions Status](https://github.com/karupanerura/Workman/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Workman/actions) [![Coverage Status](https://img.shields.io/coveralls/karupanerura/Workman/master.svg?style=flat)](https://coveralls.io/r/karupanerura/Workman?branch=master)
 # NAME
 
 Workman - light weight job-queue worker framework
